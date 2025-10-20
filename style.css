@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    color: #fff;
+    font-family: 'Consolas', 'Monaco', monospace;
+}
+
+#game-canvas {
+    display: block;
+}
+
+/* --- Start Screen --- */
+#start-screen {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+}
+
+#start-screen h1 {
+    font-size: 8vw;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+    margin-bottom: 40px;
+}
+
+.rules {
+    background-color: rgba(20, 20, 20, 0.7);
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: 1px solid #00ffff;
+    margin-bottom: 40px;
+}
+
+.rules ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rules li {
+    font-size: 1.5vw;
+    margin: 10px 0;
+}
+
+.rules span {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+.color-orange { background-color: #ffa500; box-shadow: 0 0 5px #ffa500; }
+.color-yellow { background-color: #ffff00; box-shadow: 0 0 5px #ffff00; }
+.color-green { background-color: #00ff00; box-shadow: 0 0 5px #00ff00; }
+.color-blue { background-color: #0077ff; box-shadow: 0 0 5px #0077ff; border-radius: 50%; }
+
+#start-button {
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 2vw;
+    padding: 15px 30px;
+    background-color: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+#start-button:hover {
+    background-color: #00ffff;
+    color: #000;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* --- In-Game HUD --- */
+#hud-container {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 100;
+    pointer-events: none; /* Allow clicks to go through to the canvas */
+}
+
+.hud-item {
+    font-size: 24px;
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #ff0000;
+    z-index: 150;
+}
+
+#game-over h1 {
+    font-size: 72px;
+    margin: 0;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+#game-over p {
+    font-size: 24px;
+}

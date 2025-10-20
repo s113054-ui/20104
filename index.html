@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霓虹飛車：無盡公路</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen">
+        <h1>霓虹飛車</h1>
+        <div class="rules">
+            <p><strong>目標：</strong>盡可能開得更遠，獲得最高分！</p>
+            <ul>
+                <li><span class="color-orange">■</span> 障礙物：必須閃避！</li>
+                <li><span class="color-yellow">■</span> 能量方塊：+1000 分</li>
+                <li><span class="color-green">■</span> 護盾：5秒無敵，可摧毀障礙物</li>
+                <li><span class="color-blue">O</span> 加速環：5秒極速狂飆</li>
+            </ul>
+        </div>
+        <button id="start-button">開始遊戲</button>
+    </div>
+
+    <div id="hud-container">
+        <div id="score" class="hud-item">Score: 0</div>
+        <div id="timer" class="hud-item">Time: 0.00</div>
+    </div>
+
+    <div id="game-over" class="hud" style="display: none;">
+        <h1>Game Over</h1>
+        <p>Press F5 to Restart</p>
+    </div>
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Import Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Import Game Logic -->
+    <script src="game.js" defer></script>
+</body>
+</html>
